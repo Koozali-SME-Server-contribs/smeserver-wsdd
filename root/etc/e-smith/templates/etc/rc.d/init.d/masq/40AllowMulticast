@@ -1,0 +1,14 @@
+    # Allow for wsdd
+    /sbin/iptables -A INPUT -p udp --dport 3702 -j ACCEPT
+    /sbin/iptables -A OUTPUT -p udp --dport 3702 -j ACCEPT
+
+    #/sbin/iptables -A INPUT -p tcp --dport 3702 -j ACCEPT
+    #/sbin/iptables -A OUTPUT -p tcp --dport 3702 -j ACCEPT
+
+    /sbin/iptables -A INPUT -p tcp --dport 5357 -j ACCEPT
+    /sbin/iptables -A OUTPUT -p tcp --dport 5357 -j ACCEPT
+
+    /sbin/iptables -A INPUT -d 239.255.255.250  -j ACCEPT
+    /sbin/iptables -A INPUT -s 239.255.255.250  -j ACCEPT
+    /sbin/iptables -A OUTPUT -d 239.255.255.250  -j ACCEPT
+    /sbin/iptables -A OUTPUT -s 239.255.255.250  -j ACCEPT

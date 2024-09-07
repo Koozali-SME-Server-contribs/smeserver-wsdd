@@ -1,0 +1,4 @@
+[Unit]
+After=bootstrap-console.service
+Wants=
+Wants=network-online.target
